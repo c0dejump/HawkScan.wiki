@@ -2,7 +2,7 @@
 
 Welcome to the HawkScan wiki !
 
-## Explanation of the beginning scripts
+## Beginning scripts explanation
 `python3 hawkscan.py -u url.com`
 
 - HEADER
