@@ -2,7 +2,7 @@
 
 Welcome to the HawkScan wiki !
 
-## Features
+## Explanation of the beginning scripts
 `python3 hawkscan.py -u url.com`
 
 - HEADER
@@ -18,11 +18,11 @@ Welcome to the HawkScan wiki !
 - Wayback Check
 > Check endpoints in the wayback machine (need internet connection)
 - Check in Github
-> I think the title is pretty self-explanatory :)
+> I think the title is pretty self-explanatory 😊
 - CSE
 > Check in the google CSE for potentialy found buckets, aws etc... You can add your own API KEY in modules/google_dork.py on line 106 (api_key =) | https://github.com/nightwatchcybersecurity/public-cloud-storage-search
 - GOOGLE DORK
-> Need more explication ?
+> Need more explanations ? 😋
 - Firebaseio Check
 > Check in the firebaseio to potentialy have databases (need internet connection)
 - Localhost host
