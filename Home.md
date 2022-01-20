@@ -2,7 +2,7 @@
 
 Welcome to the HawkScan wiki !
 
-## Features:
+## Features
 `python3 hawkscan.py -u url.com`
 
 - HEADER
