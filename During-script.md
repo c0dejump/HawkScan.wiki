@@ -1,5 +1,3 @@
-### Without options
-
 - Bypass forbidden page:
   > Try to bypass code response 403/401 page
     ```
