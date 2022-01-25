@@ -22,3 +22,6 @@
 
 - Scan errors:
   > When the scan is finish, Re-check all link which was in error during the scan
+
+- Report:
+  > When the scan is finish, create a HTML report
