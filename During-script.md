@@ -18,4 +18,7 @@
     ```
 
 - html actions:
-  > get all link, download files found and search s3 link
+  > get all links, download files found and search S3 links
+
+- Scan errors:
+  > When the scan is finish, Re-check all link which was in error during the scan
