@@ -32,10 +32,10 @@
     -o OUTPUT             Output to site_scan.txt (default in website directory)     
     -of OUTPUT_TYPE       Output file format. Available formats: json, csv, txt 
 ```
-
+---
 - Without options:
 > python3 hawkscan.py -u https://toto.com/
-
-- With Javascript analysis:
+---
+- With Javascript analysis:    
   Check in found page if a javascript file exist and check in this if any apiKey or other endpoint exist
 > python3 hawkscan.py -u https://toto.com/ --js  
