@@ -33,9 +33,17 @@
     -of OUTPUT_TYPE       Output file format. Available formats: json, csv, txt 
 ```
 ---
-### Without options:
+### Without options
 > python3 hawkscan.py -u https://toto.com/
 ---
-### With Javascript analysis:    
+### With Javascript analysis   
   Check in found page if a javascript file exist and check in this if any apiKey or other endpoint exist
 > python3 hawkscan.py -u https://toto.com/ --js  
+---
+### With backup extensions
+  Scan with backup extensions (see config.py to check all backup ext)     
+> python3 hawkscan.py -u https://toto.com/ -b     
+Scan with all extensions in config file: ['.db', '.swp', '.yml', '.xsd', '.xml', '.wml', '.bkp', '.rar', '.zip', '.7z', '.bak', '.bac', '.BAK', '.NEW', '.old', '.bkf', '.bok', '.cgi', '.dat', '.ini', '.log', '.key', '.conf', '.env', '_bak', '_old', '.bak1', '.json', '.lock', '.save', '.atom', '.action', '_backup', '.backup', '.config', '?stats=1', '/authorize/', '.md', '.gz', '.txt', '%01', '(1)', '.sql.gz']      
+
+> python3 hawkscan.py -u https://toto.com/ -b min     
+Scan with a minimum backup extensions: ['.bkp', '.bak', '.bac', '.BAK', '.NEW', '.old', '_bak', '_old', '.bak1', '_backup', '.backup']     
